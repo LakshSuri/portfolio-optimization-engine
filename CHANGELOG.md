@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 — Release candidate
+## 1.0.0 — 2026-12-25
 
 ### Numerical research
 
