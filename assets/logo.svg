@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512"
+     viewBox="0 0 512 512"
+     role="img"
+     aria-label="Allocation segments">
+  <rect width="512" height="512"
+        rx="112" fill="#153C33"/>
+  <path d="M244 80
+           A176 176 0 1 0 391 376
+           L315 300
+           A70 70 0 1 1 244 187Z"
+        fill="#63DFB2"/>
+  <path d="M270 62
+           A180 180 0 0 1 450 242
+           H340
+           A70 70 0 0 0 270 172Z"
+        fill="#D2FAE9"/>
+  <path d="M432 268
+           Q429 320 406 354
+           L330 278
+           L331 268Z"
+        fill="#29AA88"/>
+</svg>
